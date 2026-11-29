@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="nfe-toolkit · Verde Terminal cover" width="100%" />
+</p>
+
 # nfe-toolkit
 
 [![CI](https://github.com/gavicoding/nfe-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/nfe-toolkit/actions/workflows/ci.yml)
