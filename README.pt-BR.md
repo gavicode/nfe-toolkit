@@ -4,7 +4,7 @@
 
 # nfe-toolkit
 
-[![CI](https://github.com/gavicoding/nfe-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/nfe-toolkit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/nfe-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/nfe-toolkit/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20a%203.13-blue)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-brightgreen)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
@@ -32,13 +32,13 @@ e as mesmas funções podem ser usadas como biblioteca.
 Requer Python 3.10 ou mais novo.
 
 ```bash
-pip install git+https://github.com/gavicoding/nfe-toolkit.git
+pip install git+https://github.com/gavicode/nfe-toolkit.git
 ```
 
 Ou a partir de um clone:
 
 ```bash
-git clone https://github.com/gavicoding/nfe-toolkit.git
+git clone https://github.com/gavicode/nfe-toolkit.git
 cd nfe-toolkit
 pip install .
 ```
